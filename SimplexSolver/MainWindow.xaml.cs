@@ -377,7 +377,7 @@ namespace SimplexSolver
                 }
             }
         }
-
+        //
 
         // ИМПОРТ ИЗ EXCEL (Умное считывание в любом месте листа) 
         private void btnLoad_Click(object sender, RoutedEventArgs e)
